@@ -2,10 +2,13 @@
 
 The top-level header bar provides persistent access to primary appliance power, operating modes, live telemetry, and brightness controls across all devices.
 
+```
+
 ┌────────────────────────────────────────────────────────────────────────────────────────────────────────┐
 │ [⏻] [🛋️ Lamp] [🌙 Sleep] [🎛️ EQ] [🎬 Show] [🎯 Calib] [⚙️ Config] [ℹ️ Info] [🖥️ PC] [💾 Save] [☀️ ────] │
 └────────────────────────────────────────────────────────────────────────────────────────────────────────┘
 
+```
 
 ---
 
@@ -34,6 +37,7 @@ The top-level header bar provides persistent access to primary appliance power, 
 
 The dashboard is engineered to provide a responsive, zero-scroll appliance experience.
 
+```
 
 ┌───────────────────────────────┬───────────────────────────────┬───────────────────────────────┐
 │ COLUMN 1: THEMES & FLOW │ COLUMN 2: EFFECTS & KINETICS │ COLUMN 3: BACKDROP & PEAKS │
@@ -45,6 +49,8 @@ The dashboard is engineered to provide a responsive, zero-scroll appliance exper
 │ • 3-Button Control Ribbon: │ │ • 3-Button Control Ribbon: │
 │ [Auto] [⚙️ Flow] [Rnd] │ │ [Auto] [⚙️ Tuning] [Rnd] │
 └───────────────────────────────┴───────────────────────────────┴───────────────────────────────┘
+
+```
 
 #### Multi-Column Desktop Mode (`🖥️ PC Mode`)
 * Renders all 3 performance columns simultaneously side-by-side.
