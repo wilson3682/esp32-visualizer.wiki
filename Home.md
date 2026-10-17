@@ -1,3 +1,6 @@
+Here is the complete, production-ready `Home.md` file formatted in GitHub-Flavored Markdown. You can copy and paste this directly into your GitHub Wiki's **Home** page.
+
+```markdown
 # 📖 Audio Spectrum Visualizer & Commercial Equalizer Appliance
 
 Welcome to the central documentation hub and user wiki for the **Professional Audio Spectrum Visualizer & Commercial Equalizer Display Appliance**. 
@@ -8,7 +11,7 @@ This appliance is an embedded, laboratory-grade acoustic visualization platform 
 
 ## 🗺️ System Dashboard Architecture
 
----
+```
 ┌────────────────────────────────────────────────────────────────────────────────────────────────────────┐
 │                                       GLOBAL MASTER HEADER BAR                                         │
 │   [⏻ Power] [🛋️ Lamp] [🌙 Sleep] [🎛️ EQ] [🎬 Show] [🎯 Calib] [⚙️ Config] [ℹ️ Info] [💾 Save] [☀️ Bright]  │
@@ -25,7 +28,7 @@ This appliance is an embedded, laboratory-grade acoustic visualization platform 
 │ • 120 Master Color Themes       │   │ • Magma & Popcorn Cannons       │   │ • 120 Peak Dot Styling Modes    │
 │ • 24 Flow Direction Vectors     │   │ • Plasma Aurora Flame Beds      │   │ • 3-Band Live Macro Audio EQ    │
 └─────────────────────────────────┘   └─────────────────────────────────┘   └─────────────────────────────────┘
----
+```
 
 ---
 
