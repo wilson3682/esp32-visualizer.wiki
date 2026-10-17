@@ -34,6 +34,7 @@
 ### 📘 Operations & Safety
 * **[12. Quick Tips & Best Practices](12-Quick-Tips-Best-Practices-and-Acoustics)**
 * **[13. Health & Safety Advisory](13-Health-Advisory-and-Photosensitivity)**
+* **[🔑 License Activation & Pricing](License-Activation-and-Pricing)**
 
 ---
 
