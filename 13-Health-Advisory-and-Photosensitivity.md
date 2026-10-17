@@ -55,5 +55,5 @@ This firmware, circuit topologies, and accompanying documentation are provided o
 
 ## 🧭 Navigation Quick Links
 
-* ⬅️ **Previous Page:** [12. Quick Tips, Best Practices & Acoustic Setup](12-Quick-Tips-Best-Practices-and-Acoustics)
+* ⬅️ **Next Page:** [🔑 License Activation & Pricing](License-Activation-and-Pricing)
 * 🏠 **Return to Index:** [Home (Documentation Portal)](Home)
