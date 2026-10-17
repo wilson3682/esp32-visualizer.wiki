@@ -10,7 +10,7 @@
 
 <br>
 
-<sub>**Audio Spectrum Visualizer & Commercial Equalizer Display Appliance** • Firmware ver. 1.2</sub>  
+<sub>**Audio Spectrum Visualizer & Commercial Equalizer Display Appliance** • Firmware ver. 1.3</sub>  
 <sub>Designed for high-performance dual-core microcontrollers & addressable LED clusters. Provided on an as-is basis.</sub>
 
 </div>
