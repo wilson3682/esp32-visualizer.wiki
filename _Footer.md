@@ -2,7 +2,7 @@
 
 <div align="center">
 
-**[🏠 Wiki Home](Home)** • **[🎛️ Equalizer Studio](07-Equalizer-Studio-and-Frequency-Tuner)** • **[🎬 Showcase Sequencer](08-Master-Show-Playlist-Sequencer)** • **[⚙️ Config Hub](09-Configuration-Hub-and-Safe-Storage)** • **[📘 Wiring Guide](11-Hardware-Wiring-Cluster-Topology-and-Relay-Guide)** • **[⬆️ Back to Top](#)**
+**[🏠 Wiki Home](Home)** • **[⬆️ Back to Top](#)**
 
 <br>
 
