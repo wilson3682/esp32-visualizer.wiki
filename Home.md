@@ -8,7 +8,7 @@ This appliance is an embedded, laboratory-grade acoustic visualization platform 
 
 ## 🗺️ System Dashboard Architecture
 
-```
+---
 ┌────────────────────────────────────────────────────────────────────────────────────────────────────────┐
 │                                       GLOBAL MASTER HEADER BAR                                         │
 │   [⏻ Power] [🛋️ Lamp] [🌙 Sleep] [🎛️ EQ] [🎬 Show] [🎯 Calib] [⚙️ Config] [ℹ️ Info] [💾 Save] [☀️ Bright]  │
@@ -25,7 +25,7 @@ This appliance is an embedded, laboratory-grade acoustic visualization platform 
 │ • 120 Master Color Themes       │   │ • Magma & Popcorn Cannons       │   │ • 120 Peak Dot Styling Modes    │
 │ • 24 Flow Direction Vectors     │   │ • Plasma Aurora Flame Beds      │   │ • 3-Band Live Macro Audio EQ    │
 └─────────────────────────────────┘   └─────────────────────────────────┘   └─────────────────────────────────┘
-```
+---
 
 ---
 
@@ -99,4 +99,4 @@ Follow this sequence when powering on your appliance for the first time:
 
 > [!CAUTION]
 > **Health Advisory:** This visualizer produces energetic, sound-reactive lighting and strobe transients. Individuals with photosensitive epilepsy or severe visual sensitivities should review the [Photosensitivity Guidelines](11-Best-Practices-and-Safety#2-health-advisory--photosensitivity-disclaimer) before operation.
-```
+---
