@@ -1,6 +1,3 @@
-Here is the complete, production-ready `Home.md` file formatted in GitHub-Flavored Markdown. You can copy and paste this directly into your GitHub Wiki's **Home** page.
-
-```markdown
 # 📖 Audio Spectrum Visualizer & Commercial Equalizer Appliance
 
 Welcome to the central documentation hub and user wiki for the **Professional Audio Spectrum Visualizer & Commercial Equalizer Display Appliance**. 
