@@ -59,4 +59,4 @@ Each microcontroller is identified by its unique, factory-burned silicon MAC add
 ## 🧭 Navigation Quick Links
 
 * 🏠 **Return to Index:** [Home (Documentation Portal)](Home)
-* ⚙️ **Related Page:** [09. Configuration Hub & Safe Storage Management](09-Configuration-Hub-and-Safe-Storage)
+* ⚙️ **Related Page:** [13. Health Advisory & Photosensitivity Disclaimer](13-Health-Advisory-and-Photosensitivity)
