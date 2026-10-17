@@ -28,6 +28,7 @@ This comprehensive documentation details the purpose, operation, acoustic DSP pi
 | **11** | `11-Hardware-Wiring-Cluster-Topology-and-Relay-Guide.md` | **[Hardware Wiring, Cluster Topology & Relay Guide](11-Hardware-Wiring-Cluster-Topology-and-Relay-Guide):** High-current 5V parallel bus bars, 16×16 modular cluster chaining, WS2813/WS2815 dual-data wiring, and AC mains relay isolation. |
 | **12** | `12-Quick-Tips-Best-Practices-and-Acoustics.md` | **[Quick Tips, Best Practices & Acoustic Setup](12-Quick-Tips-Best-Practices-and-Acoustics):** Essential operation workflows, room acoustic calibration, USB current limits, and transient response optimization. |
 | **13** | `13-Health-Advisory-and-Photosensitivity.md` | **[Health Advisory & Photosensitivity Disclaimer](13-Health-Advisory-and-Photosensitivity):** Visual health warnings, photosensitive seizure avoidance, strobe precautions, and limitation of liability. |
+| **14** | `License-Activation-and-Pricing.md` | **[License Activation & Pricing](License-Activation-and-Pricing):** Free 2-minute demo mode, hardware MAC ID lookup, permanent unlock, and sales contact. |
 
 ---
 
